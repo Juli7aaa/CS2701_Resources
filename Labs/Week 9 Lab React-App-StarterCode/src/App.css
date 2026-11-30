@@ -133,3 +133,11 @@ ul.navlist li a:hover {
         overflow-wrap: break-word;
     }
 }
+/* Weather box in the sidebar: dark text so it's readable on the light background */
+.weather {
+  color: #1a1a1a;
+  padding: 0 16px;
+}
+.weather h3 {
+  margin-bottom: 4px;
+}
